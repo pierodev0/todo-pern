@@ -1,0 +1,212 @@
+{
+  "yaakVersion": "2025.8.2",
+  "yaakSchema": 4,
+  "timestamp": "2025-12-01T23:02:22.916742061",
+  "resources": {
+    "workspaces": [
+      {
+        "model": "workspace",
+        "id": "wk_AG76xA4otJ",
+        "createdAt": "2025-10-20T04:34:31.579541880",
+        "updatedAt": "2025-10-20T04:34:31.579542652",
+        "authentication": {},
+        "authenticationType": null,
+        "description": "",
+        "headers": [],
+        "name": "Playlist",
+        "encryptionKeyChallenge": null,
+        "settingValidateCertificates": true,
+        "settingFollowRedirects": true,
+        "settingRequestTimeout": 0
+      }
+    ],
+    "environments": [
+      {
+        "model": "environment",
+        "id": "ev_BGFkDC3Xzt",
+        "workspaceId": "wk_AG76xA4otJ",
+        "createdAt": "2025-11-27T18:45:21.967545182",
+        "updatedAt": "2025-11-27T18:46:20.188406777",
+        "name": "Global Variables",
+        "public": false,
+        "base": true,
+        "parentModel": "workspace",
+        "parentId": null,
+        "variables": [
+          {
+            "enabled": true,
+            "name": "URL",
+            "value": "localhost:4001/api",
+            "id": "e6I0Sp4QBK"
+          }
+        ],
+        "color": null,
+        "sortPriority": 0.0
+      }
+    ],
+    "folders": [],
+    "httpRequests": [
+      {
+        "model": "http_request",
+        "id": "rq_esVuvPpsoo",
+        "createdAt": "2025-10-20T20:29:11.542185564",
+        "updatedAt": "2025-10-20T20:35:57.230107912",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "qTx2IgPu0g"
+          }
+        ],
+        "method": "DELETE",
+        "name": "Eliminar song",
+        "sortPriority": -440233727026.9995,
+        "url": "${[ URL ]}/songs/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_vN98qRvSFU",
+        "createdAt": "2025-10-20T20:25:55.986493326",
+        "updatedAt": "2025-12-01T22:26:51.799253906",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "qTx2IgPu0g"
+          }
+        ],
+        "method": "PATCH",
+        "name": "Actualizar song liked",
+        "sortPriority": -880467454053.999,
+        "url": "${[ URL ]}/songs/6",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_RECkJH4iEE",
+        "createdAt": "2025-10-20T20:22:22.644735946",
+        "updatedAt": "2025-11-30T21:32:03.760093215",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"title\" : \"Creep - modified222\",\n  \"artist\": \"Radiohead -2\",\n  \"release_year\": 2005,\n  \"liked\" : false\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "qTx2IgPu0g"
+          }
+        ],
+        "method": "PUT",
+        "name": "Actualizar song",
+        "sortPriority": -1760934908107.999,
+        "url": "${[ URL ]}/songs/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_NQLBddrsVu",
+        "createdAt": "2025-10-20T20:15:47.096768080",
+        "updatedAt": "2025-10-20T20:35:47.738833697",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": ""
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "qTx2IgPu0g"
+          }
+        ],
+        "method": "GET",
+        "name": "Listar song por Id",
+        "sortPriority": -1760934908107.999,
+        "url": "${[ URL ]}/songs/1",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_3Daun7pmgM",
+        "createdAt": "2025-10-20T05:14:21.512465897",
+        "updatedAt": "2025-12-01T22:28:06.784718858",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {},
+        "bodyType": null,
+        "description": "",
+        "headers": [],
+        "method": "GET",
+        "name": "Listar songs",
+        "sortPriority": -1760934908108.0,
+        "url": "${[ URL ]}/songs",
+        "urlParameters": []
+      },
+      {
+        "model": "http_request",
+        "id": "rq_5wm95DCwMU",
+        "createdAt": "2025-10-20T04:35:08.171175058",
+        "updatedAt": "2025-10-20T20:10:57.883240221",
+        "workspaceId": "wk_AG76xA4otJ",
+        "folderId": null,
+        "authentication": {},
+        "authenticationType": null,
+        "body": {
+          "text": "{\n  \"title\" : \"Creep\",\n  \"artist\": \"Radiohead\",\n  \"release_year\": 2005\n}"
+        },
+        "bodyType": "application/json",
+        "description": "",
+        "headers": [
+          {
+            "enabled": true,
+            "name": "Content-Type",
+            "value": "application/json",
+            "id": "qTx2IgPu0g"
+          }
+        ],
+        "method": "POST",
+        "name": "Create songs",
+        "sortPriority": -1760934908108.0,
+        "url": "${[ URL ]}/songs",
+        "urlParameters": []
+      }
+    ],
+    "grpcRequests": [],
+    "websocketRequests": []
+  }
+}
